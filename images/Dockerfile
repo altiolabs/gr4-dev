@@ -329,7 +329,8 @@ LABEL org.opencontainers.image.title="gr4-control-plane-runtime" \
       org.opencontainers.image.version="${OCI_VERSION}"
 
 ENV PATH="/opt/gr4-control-plane/bin:${PATH}" \
-    GNURADIO4_PLUGIN_DIRECTORIES="/usr/local/lib/gnuradio-4/plugins:/usr/local/lib:/opt/gr4-control-plane/lib"
+    GNURADIO4_PLUGIN_DIRECTORIES="/usr/local/lib/gnuradio-4/plugins:/usr/local/lib:/opt/gr4-control-plane/lib" \
+    GR4CP_HOST=0.0.0.0
 
 WORKDIR /opt/gr4-control-plane
 EXPOSE 8080
